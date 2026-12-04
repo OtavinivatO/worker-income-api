@@ -1,4 +1,4 @@
-# Worker Income API
+# Worker Income API (Feito durante o curso JAVA do professor Nélio Alves)
 
 API REST em **Spring Boot** que calcula a **renda mensal de um funcionário**: salário base somado ao valor dos contratos por hora firmados no mês consultado.
 
